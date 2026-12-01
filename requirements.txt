@@ -1,0 +1,11 @@
+# 家庭资产配置实验室 V7
+# 建议 Python 3.10（Windows x64）
+# 运行及打包所需依赖；请在独立的轻量 Conda 环境中安装。
+
+streamlit>=1.50,<2.0
+numpy>=1.26,<3.0
+pandas>=2.1,<4.0
+plotly>=5.20,<7.0
+pyarrow>=15,<30
+watchdog>=4,<7
+pyinstaller>=6.22,<7.0
